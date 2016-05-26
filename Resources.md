@@ -1,7 +1,6 @@
 # Scotland / Edinburgh
 
 * https://github.com/ewan-klein/ilwhack/tree/master/2014/AirQuality
-* http://www.edinburgh.gov.uk/downloads/file/11564/laqm_progress_report_2013
 * http://www.edinburgh.gov.uk/downloads/download/117/local_air_quality_management_reports
 * http://scot.okfn.org/2015/06/11/getting-the-measure-of-scotlands-air-pollution-problem/
 * https://myleith.shinyapps.io/myedinburgh/
