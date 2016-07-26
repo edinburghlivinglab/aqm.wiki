@@ -13,16 +13,16 @@ Examples of *in situ* displays: [Air Bare](http://brokensidewalk.com/2015/air-ba
 
 ## User Needs
 
-Assuming that the visualisation is used as a `decision-support' aid by individuals, it's useful to think about the kind of questions that the user might ask. For example:
+Assuming that the visualisation is used as a 'decision-support' aid by individuals, it's useful to think about the kind of questions that the user might ask. For example:
 
 * What is my current exposure?
 * How does current exposure information effect my decisions (e.g. where to go)
 * How does exposure here compare to nearby?
 * How does exposure here now compare to yesterday, last week,... , predictions for later?
-* What is my cumulative exposure today?
+* What is my cumulative exposure today? [figuring out what cumulative exposure means could be tricky/infeasible]
 * What is my cumulative exposure since X days ago?
-* I'm suffering an asthma attack:
-    - which gases are most harmful to me?
+* I'm experiencing difficult breathing right now:
+    - does this give me evidence about what gases are most harmful to me?
     - what spikes in pollutants are occurring now?
     - what else might be relevant? (Wind speed and direction, other weather conditions, altitude, traffic congestion nearby, being indoors/outdoors, time of day, exertion)
     - what spikes in pollutants happened in the last few days (i.e., delayed reaction)?
