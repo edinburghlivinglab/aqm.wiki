@@ -1,3 +1,7 @@
+# Visualisation
+
+* http://yelin.in/works/instano2 and http://www.slideshare.net/yelin988/making-the-invisible-visible-39191096
+
 # Scotland / Edinburgh
 
 * https://github.com/ewan-klein/ilwhack/tree/master/2014/AirQuality
@@ -12,7 +16,6 @@
 # Sensors
 
 * http://www.libelium.com/development/waspmote/documentation/gases-pro-board-technical-guide/
-
 
 
 
